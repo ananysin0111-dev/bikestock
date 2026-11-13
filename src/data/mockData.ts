@@ -47,40 +47,40 @@ export const BRAND_THEMES: Record<BikeBrand, { accentColor: string; bgSoft: stri
 
 export const BIKE_MODELS: BikeModel[] = [
   // Hero Models
-  { id: 'hero-splendor', brand: 'Hero', name: 'Splendor Plus', engineCc: 97.2, yearRange: '2018-2026', popularCategory: 'Engine', totalPartsCount: 84 },
-  { id: 'hero-hfdeluxe', brand: 'Hero', name: 'HF Deluxe', engineCc: 97.2, yearRange: '2019-2026', popularCategory: 'Brakes', totalPartsCount: 62 },
-  { id: 'hero-glamour', brand: 'Hero', name: 'Glamour 125', engineCc: 124.7, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 71 },
-  { id: 'hero-xpulse', brand: 'Hero', name: 'Xpulse 200 4V', engineCc: 199.6, yearRange: '2021-2026', popularCategory: 'Suspension', totalPartsCount: 95 },
-  { id: 'hero-passion', brand: 'Hero', name: 'Passion Plus', engineCc: 97.2, yearRange: '2022-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 56 },
+  { id: 'hero-splendor', vehicleType: 'Motorcycle', brand: 'Hero', name: 'Splendor Plus', engineCc: 97.2, yearRange: '2018-2026', popularCategory: 'Engine', totalPartsCount: 84 },
+  { id: 'hero-hfdeluxe', vehicleType: 'Motorcycle', brand: 'Hero', name: 'HF Deluxe', engineCc: 97.2, yearRange: '2019-2026', popularCategory: 'Brakes', totalPartsCount: 62 },
+  { id: 'hero-glamour', vehicleType: 'Motorcycle', brand: 'Hero', name: 'Glamour 125', engineCc: 124.7, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 71 },
+  { id: 'hero-xpulse', vehicleType: 'Motorcycle', brand: 'Hero', name: 'Xpulse 200 4V', engineCc: 199.6, yearRange: '2021-2026', popularCategory: 'Suspension', totalPartsCount: 95 },
+  { id: 'hero-passion', vehicleType: 'Motorcycle', brand: 'Hero', name: 'Passion Plus', engineCc: 97.2, yearRange: '2022-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 56 },
 
   // Honda Models
-  { id: 'honda-activa6g', brand: 'Honda', name: 'Activa 6G', engineCc: 109.5, yearRange: '2020-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 110 },
-  { id: 'honda-shine125', brand: 'Honda', name: 'Shine 125', engineCc: 123.9, yearRange: '2019-2026', popularCategory: 'Engine', totalPartsCount: 88 },
-  { id: 'honda-unicorn160', brand: 'Honda', name: 'Unicorn 160', engineCc: 162.7, yearRange: '2020-2026', popularCategory: 'Suspension', totalPartsCount: 74 },
-  { id: 'honda-sp125', brand: 'Honda', name: 'SP 125', engineCc: 123.9, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 68 },
-  { id: 'honda-hornet', brand: 'Honda', name: 'Hornet 2.0', engineCc: 184.4, yearRange: '2021-2026', popularCategory: 'Brakes', totalPartsCount: 82 },
+  { id: 'honda-activa6g', vehicleType: 'Scooter', brand: 'Honda', name: 'Activa 6G', engineCc: 109.5, yearRange: '2020-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 110 },
+  { id: 'honda-shine125', vehicleType: 'Motorcycle', brand: 'Honda', name: 'Shine 125', engineCc: 123.9, yearRange: '2019-2026', popularCategory: 'Engine', totalPartsCount: 88 },
+  { id: 'honda-unicorn160', vehicleType: 'Motorcycle', brand: 'Honda', name: 'Unicorn 160', engineCc: 162.7, yearRange: '2020-2026', popularCategory: 'Suspension', totalPartsCount: 74 },
+  { id: 'honda-sp125', vehicleType: 'Motorcycle', brand: 'Honda', name: 'SP 125', engineCc: 123.9, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 68 },
+  { id: 'honda-hornet', vehicleType: 'Motorcycle', brand: 'Honda', name: 'Hornet 2.0', engineCc: 184.4, yearRange: '2021-2026', popularCategory: 'Brakes', totalPartsCount: 82 },
 
   // Bajaj Models
-  { id: 'bajaj-pulsar150', brand: 'Bajaj', name: 'Pulsar 150', engineCc: 149.5, yearRange: '2016-2026', popularCategory: 'Engine', totalPartsCount: 118 },
-  { id: 'bajaj-ns200', brand: 'Bajaj', name: 'Pulsar NS200', engineCc: 199.5, yearRange: '2018-2026', popularCategory: 'Brakes', totalPartsCount: 94 },
-  { id: 'bajaj-platina110', brand: 'Bajaj', name: 'Platina 110 ABS', engineCc: 115.4, yearRange: '2021-2026', popularCategory: 'Suspension', totalPartsCount: 64 },
-  { id: 'bajaj-dominar400', brand: 'Bajaj', name: 'Dominar 400', engineCc: 373.3, yearRange: '2019-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 86 },
-  { id: 'bajaj-avenger220', brand: 'Bajaj', name: 'Avenger 220 Cruise', engineCc: 220.0, yearRange: '2018-2026', popularCategory: 'Electrical', totalPartsCount: 59 },
+  { id: 'bajaj-pulsar150', vehicleType: 'Motorcycle', brand: 'Bajaj', name: 'Pulsar 150', engineCc: 149.5, yearRange: '2016-2026', popularCategory: 'Engine', totalPartsCount: 118 },
+  { id: 'bajaj-ns200', vehicleType: 'Motorcycle', brand: 'Bajaj', name: 'Pulsar NS200', engineCc: 199.5, yearRange: '2018-2026', popularCategory: 'Brakes', totalPartsCount: 94 },
+  { id: 'bajaj-platina110', vehicleType: 'Motorcycle', brand: 'Bajaj', name: 'Platina 110 ABS', engineCc: 115.4, yearRange: '2021-2026', popularCategory: 'Suspension', totalPartsCount: 64 },
+  { id: 'bajaj-dominar400', vehicleType: 'Motorcycle', brand: 'Bajaj', name: 'Dominar 400', engineCc: 373.3, yearRange: '2019-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 86 },
+  { id: 'bajaj-avenger220', vehicleType: 'Motorcycle', brand: 'Bajaj', name: 'Avenger 220 Cruise', engineCc: 220.0, yearRange: '2018-2026', popularCategory: 'Electrical', totalPartsCount: 59 },
 
   // TVS Models
-  { id: 'tvs-apachertr160', brand: 'TVS', name: 'Apache RTR 160 4V', engineCc: 159.7, yearRange: '2019-2026', popularCategory: 'Brakes', totalPartsCount: 106 },
-  { id: 'tvs-jupiter125', brand: 'TVS', name: 'Jupiter 125', engineCc: 124.8, yearRange: '2021-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 92 },
-  { id: 'tvs-raider125', brand: 'TVS', name: 'Raider 125', engineCc: 124.8, yearRange: '2021-2026', popularCategory: 'Electrical', totalPartsCount: 78 },
-  { id: 'tvs-ntorq125', brand: 'TVS', name: 'Ntorq 125 Race XP', engineCc: 124.8, yearRange: '2020-2026', popularCategory: 'Clutch and Transmission', totalPartsCount: 88 },
-  { id: 'tvs-ronin225', brand: 'TVS', name: 'Ronin 225', engineCc: 225.9, yearRange: '2022-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 65 },
+  { id: 'tvs-apachertr160', vehicleType: 'Motorcycle', brand: 'TVS', name: 'Apache RTR 160 4V', engineCc: 159.7, yearRange: '2019-2026', popularCategory: 'Brakes', totalPartsCount: 106 },
+  { id: 'tvs-jupiter125', vehicleType: 'Scooter', brand: 'TVS', name: 'Jupiter 125', engineCc: 124.8, yearRange: '2021-2026', popularCategory: 'Filters and Lubricants', totalPartsCount: 92 },
+  { id: 'tvs-raider125', vehicleType: 'Motorcycle', brand: 'TVS', name: 'Raider 125', engineCc: 124.8, yearRange: '2021-2026', popularCategory: 'Electrical', totalPartsCount: 78 },
+  { id: 'tvs-ntorq125', vehicleType: 'Scooter', brand: 'TVS', name: 'Ntorq 125 Race XP', engineCc: 124.8, yearRange: '2020-2026', popularCategory: 'Clutch and Transmission', totalPartsCount: 88 },
+  { id: 'tvs-ronin225', vehicleType: 'Motorcycle', brand: 'TVS', name: 'Ronin 225', engineCc: 225.9, yearRange: '2022-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 65 },
 
   // Royal Enfield Models
-  { id: 're-classic350', brand: 'Royal Enfield', name: 'Classic 350 (J-Series)', engineCc: 349.0, yearRange: '2021-2026', popularCategory: 'Engine', totalPartsCount: 142 },
-  { id: 're-bullet350', brand: 'Royal Enfield', name: 'Bullet 350', engineCc: 349.0, yearRange: '2023-2026', popularCategory: 'Brakes', totalPartsCount: 114 },
-  { id: 're-hunter350', brand: 'Royal Enfield', name: 'Hunter 350', engineCc: 349.0, yearRange: '2022-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 98 },
-  { id: 're-himalayan450', brand: 'Royal Enfield', name: 'Himalayan 450 (Sherpa)', engineCc: 452.0, yearRange: '2024-2026', popularCategory: 'Suspension', totalPartsCount: 125 },
-  { id: 're-meteor350', brand: 'Royal Enfield', name: 'Meteor 350', engineCc: 349.0, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 90 },
-  { id: 're-gt650', brand: 'Royal Enfield', name: 'Continental GT 650', engineCc: 648.0, yearRange: '2019-2026', popularCategory: 'Engine', totalPartsCount: 104 }
+  { id: 're-classic350', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Classic 350 (J-Series)', engineCc: 349.0, yearRange: '2021-2026', popularCategory: 'Engine', totalPartsCount: 142 },
+  { id: 're-bullet350', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Bullet 350', engineCc: 349.0, yearRange: '2023-2026', popularCategory: 'Brakes', totalPartsCount: 114 },
+  { id: 're-hunter350', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Hunter 350', engineCc: 349.0, yearRange: '2022-2026', popularCategory: 'Wheels and Tyres', totalPartsCount: 98 },
+  { id: 're-himalayan450', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Himalayan 450 (Sherpa)', engineCc: 452.0, yearRange: '2024-2026', popularCategory: 'Suspension', totalPartsCount: 125 },
+  { id: 're-meteor350', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Meteor 350', engineCc: 349.0, yearRange: '2020-2026', popularCategory: 'Electrical', totalPartsCount: 90 },
+  { id: 're-gt650', vehicleType: 'Motorcycle', brand: 'Royal Enfield', name: 'Continental GT 650', engineCc: 648.0, yearRange: '2019-2026', popularCategory: 'Engine', totalPartsCount: 104 }
 ];
 
 export const PART_CATEGORIES: PartCategory[] = [
